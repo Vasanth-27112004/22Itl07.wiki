@@ -13,4 +13,5 @@
 5.notepad text name reg dept:
 ![image](https://github.com/user-attachments/assets/5acfa015-9364-42b7-b254-b771975f2aa8)
 
+6.git canfig
 
