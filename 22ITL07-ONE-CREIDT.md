@@ -13,5 +13,18 @@
 5.notepad text name reg dept:
 ![image](https://github.com/user-attachments/assets/5acfa015-9364-42b7-b254-b771975f2aa8)
 
-6.git canfig
+6.git added txt:
+![image](https://github.com/user-attachments/assets/d62fd5fd-78ee-4ed4-baeb-b752b0512df9)
+
+7.git commit:
+![image](https://github.com/user-attachments/assets/23002fc2-cd96-420c-aea9-f374b00dd855)
+
+8.git log:
+![image](https://github.com/user-attachments/assets/2a32969c-344c-4bf6-b404-ec5cc6cbbc6f)
+
+9.git branch:
+![image](https://github.com/user-attachments/assets/ab6a986f-7f46-4fc6-85d4-f151ab170646)
+
+
+
 
