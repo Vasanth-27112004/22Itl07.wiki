@@ -25,7 +25,11 @@
 9.git branch:
 ![image](https://github.com/user-attachments/assets/ab6a986f-7f46-4fc6-85d4-f151ab170646)
 
-10.
+10.git remote add:
+![image](https://github.com/user-attachments/assets/bd96d605-4bc0-4119-bfd5-4bd48efd423c)
+
+
+
 
 
 
