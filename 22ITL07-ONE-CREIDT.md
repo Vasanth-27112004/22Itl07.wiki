@@ -10,3 +10,7 @@
 4.add to name reg dept:
 ![image](https://github.com/user-attachments/assets/54aba9f7-50fe-4eff-aa0a-72cf5f26b5af)
 
+5.notepad text name reg dept:
+![image](https://github.com/user-attachments/assets/5acfa015-9364-42b7-b254-b771975f2aa8)
+
+
