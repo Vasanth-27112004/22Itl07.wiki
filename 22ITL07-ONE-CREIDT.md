@@ -6,3 +6,7 @@
 
 3.git init:
 ![image](https://github.com/user-attachments/assets/ee6563fd-257a-4bfd-b91f-756287f5333c)
+
+4.add to name reg dept:
+![image](https://github.com/user-attachments/assets/54aba9f7-50fe-4eff-aa0a-72cf5f26b5af)
+
