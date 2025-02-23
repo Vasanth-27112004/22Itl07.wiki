@@ -28,7 +28,7 @@
 10.git remote add:
 ![image](https://github.com/user-attachments/assets/bd96d605-4bc0-4119-bfd5-4bd48efd423c)
 
-11.git code:
+11.git to github code:
 ![image](https://github.com/user-attachments/assets/602527c0-9153-47b0-8e67-4454728374ad)
 
 
