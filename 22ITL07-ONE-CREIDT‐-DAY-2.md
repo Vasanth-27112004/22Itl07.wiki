@@ -4,6 +4,9 @@ docker image:
 ![image](https://github.com/user-attachments/assets/c36f5f97-2747-40be-8f13-b03def9718bf)
 docker pull nginx:
 ![image](https://github.com/user-attachments/assets/03cb164c-c752-4f78-ad22-76fb8528f3e7)
+docker pull hello world:
+![image](https://github.com/user-attachments/assets/e80e2821-43fa-439a-87e6-92023bc759b4)
+
 
 
 
