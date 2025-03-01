@@ -10,6 +10,9 @@ docker remove image:
 ![image](https://github.com/user-attachments/assets/0d7a2256-f85b-42a7-87fe-a448527c1ff2)
 docker run hello world:
 ![image](https://github.com/user-attachments/assets/e1780099-3e92-40a8-bb6f-3f2c7c97bd9b)
+docker container list:
+![image](https://github.com/user-attachments/assets/8e46d8e3-6987-48ad-9f08-1b2c0e95c980)
+
 
 
 
