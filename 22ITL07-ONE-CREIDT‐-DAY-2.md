@@ -6,6 +6,9 @@ docker pull nginx:
 ![image](https://github.com/user-attachments/assets/03cb164c-c752-4f78-ad22-76fb8528f3e7)
 docker pull hello world:
 ![image](https://github.com/user-attachments/assets/e80e2821-43fa-439a-87e6-92023bc759b4)
+docker remove image:
+![image](https://github.com/user-attachments/assets/0d7a2256-f85b-42a7-87fe-a448527c1ff2)
+
 
 
 
