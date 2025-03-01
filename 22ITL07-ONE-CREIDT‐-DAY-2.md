@@ -30,6 +30,10 @@ docker login:
 ![image](https://github.com/user-attachments/assets/98051bb2-95d2-4395-a2a8-acadbcc96c0e)
 docker logout:
 ![image](https://github.com/user-attachments/assets/4df7948c-27db-49e0-879b-494e632ba967)
+create a application hello world:
+![Screenshot 2025-03-01 145055](https://github.com/user-attachments/assets/d921250d-e869-4b4f-add0-6a65d4106a9c)
+![Screenshot 2025-03-01 145207](https://github.com/user-attachments/assets/27b4921b-f15c-4550-8843-b101b7323523)
+
 
 
 
