@@ -8,6 +8,9 @@ docker pull hello world:
 ![image](https://github.com/user-attachments/assets/e80e2821-43fa-439a-87e6-92023bc759b4)
 docker remove image:
 ![image](https://github.com/user-attachments/assets/0d7a2256-f85b-42a7-87fe-a448527c1ff2)
+docker run hello world:
+![image](https://github.com/user-attachments/assets/e1780099-3e92-40a8-bb6f-3f2c7c97bd9b)
+
 
 
 
