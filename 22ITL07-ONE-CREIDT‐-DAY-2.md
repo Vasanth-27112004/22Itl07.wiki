@@ -12,6 +12,9 @@ docker run hello world:
 ![image](https://github.com/user-attachments/assets/e1780099-3e92-40a8-bb6f-3f2c7c97bd9b)
 docker container list:
 ![image](https://github.com/user-attachments/assets/8e46d8e3-6987-48ad-9f08-1b2c0e95c980)
+docker container:
+![image](https://github.com/user-attachments/assets/51989551-6d1f-4e8b-9d0b-41aa667af829)
+
 
 
 
