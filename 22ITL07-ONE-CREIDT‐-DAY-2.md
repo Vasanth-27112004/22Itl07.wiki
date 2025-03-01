@@ -14,6 +14,9 @@ docker container list:
 ![image](https://github.com/user-attachments/assets/8e46d8e3-6987-48ad-9f08-1b2c0e95c980)
 docker container:
 ![image](https://github.com/user-attachments/assets/51989551-6d1f-4e8b-9d0b-41aa667af829)
+docker container rm:
+![image](https://github.com/user-attachments/assets/e7e814e4-ddc9-4910-aaf1-6ee5eec958d6)
+
 
 
 
