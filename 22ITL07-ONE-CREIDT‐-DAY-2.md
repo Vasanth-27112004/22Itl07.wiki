@@ -18,6 +18,8 @@ docker container rm:
 ![image](https://github.com/user-attachments/assets/e7e814e4-ddc9-4910-aaf1-6ee5eec958d6)
 docker run getting started:
 ![image](https://github.com/user-attachments/assets/9e427bf2-84d4-4105-828e-f6458c9bcf11)
+docker run -d:
+![image](https://github.com/user-attachments/assets/95294696-c1d1-4145-9cd9-6fa15b14dbed)
 
 
 
