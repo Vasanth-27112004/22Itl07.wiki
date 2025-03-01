@@ -28,6 +28,8 @@ docker browser 80:80:
 ![image](https://github.com/user-attachments/assets/2f8634bc-eb12-4996-b0da-89ec080dbddf)
 docker login:
 ![image](https://github.com/user-attachments/assets/98051bb2-95d2-4395-a2a8-acadbcc96c0e)
+docker logout:
+![image](https://github.com/user-attachments/assets/4df7948c-27db-49e0-879b-494e632ba967)
 
 
 
