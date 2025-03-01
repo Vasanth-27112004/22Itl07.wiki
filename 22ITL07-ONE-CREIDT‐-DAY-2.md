@@ -20,6 +20,8 @@ docker run getting started:
 ![image](https://github.com/user-attachments/assets/9e427bf2-84d4-4105-828e-f6458c9bcf11)
 docker run -d:
 ![image](https://github.com/user-attachments/assets/95294696-c1d1-4145-9cd9-6fa15b14dbed)
+docker ps:
+![image](https://github.com/user-attachments/assets/f5166a81-b0ca-4f89-808d-a9906cf376d1)
 
 
 
