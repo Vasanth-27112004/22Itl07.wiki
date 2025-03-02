@@ -6,6 +6,9 @@ docker image:
 ![image](https://github.com/user-attachments/assets/92b141bf-ddb2-4db5-9d0f-1fe5f6b3d618)
 docker pushed:
 ![image](https://github.com/user-attachments/assets/0418f817-38dd-4b92-9b04-338eea6a70b7)
+docker compose yml:
+![image](https://github.com/user-attachments/assets/f7cc8f3c-ee63-4419-a020-09cf39c73b5a)
+
 
 
 
